@@ -1,5 +1,7 @@
 CSC584 Individual Assignment 2
+
 Student Profile Management System
+
 This project is a database-based Student Profile Management System
 developed using Java Servlet, JSP, JDBC, HTML and CSS.
 Features
