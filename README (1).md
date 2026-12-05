@@ -120,7 +120,7 @@ HTML Form
 
 
 
-!\[Personal Profile Form](screenshots2/01-profile-form.png)
+![Personal Profile Form](screenshots2/01-profile-form.png)
 
 
 
@@ -128,7 +128,7 @@ HTML Form
 
 
 
-!\[Submitted Personal Profile](screenshots2/02-profile-submitted.png)
+![Submitted Personal Profile](screenshots2/02-profile-submitted.png)
 
 
 
@@ -136,7 +136,7 @@ HTML Form
 
 
 
-!\[View All Profiles](screenshots2/03-view-all-profiles.png)
+![View All Profiles](screenshots2/03-view-all-profiles.png)
 
 
 
@@ -144,7 +144,7 @@ HTML Form
 
 
 
-!\[Search Profiles](screenshots2/04-search-profiles.png)
+![Search Profiles](screenshots2/04-search-profiles.png)
 
 
 
@@ -152,7 +152,7 @@ HTML Form
 
 
 
-!\[Edit Profile Form](screenshots2/05-edit-profile-form.png)
+![Edit Profile Form](screenshots2/05-edit-profile-form.png)
 
 
 
@@ -160,7 +160,7 @@ HTML Form
 
 
 
-!\[Updated Profile](screenshots2/06-profile-updated.png)
+![Updated Profile](screenshots2/06-profile-updated.png)
 
 
 
@@ -168,7 +168,7 @@ HTML Form
 
 
 
-!\[Delete Confirmation](screenshots2/07-delete-confirmation.png)
+![Delete Confirmation](screenshots2/07-delete-confirmation.png)
 
 
 
@@ -176,7 +176,7 @@ HTML Form
 
 
 
-!\[Profile Deleted](screenshots2/08-profile-deleted.png)
+![Profile Deleted](screenshots2/08-profile-deleted.png)
 
 
 
@@ -184,7 +184,7 @@ HTML Form
 
 
 
-!\[Database Table](screenshots2/09-database-table.png)
+![Database Table](screenshots2/09-database-table.png)
 
 
 
